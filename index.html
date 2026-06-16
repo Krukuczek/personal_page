@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jakub Krukowski — IT Administrator</title>
+<meta name="description" content="Jakub Krukowski — IT Administrator. Active Directory, Azure, security & endpoint management.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<header class="nav">
+  <nav class="nav__inner">
+    <div class="nav__links">
+      <a href="#home" class="pill pill--ghost active" data-key="nav.home">Home</a>
+      <a href="#about" class="pill pill--ghost" data-key="nav.about">About</a>
+      <a href="#skills" class="pill pill--ghost" data-key="nav.skills">Skills</a>
+    </div>
+    <button class="lang-switch" id="langSwitch" aria-label="Switch language">
+      <span class="lang-switch__code" id="langCode">PL</span>
+      <span class="lang-switch__flag" id="langFlag">🇵🇱</span>
+    </button>
+  </nav>
+</header>
+
+<!-- ===== HERO ===== -->
+<section id="home" class="hero">
+  <div class="hero__bg" aria-hidden="true">
+    <svg class="gear gear--big" viewBox="0 0 200 200"><use href="#gearShape"/></svg>
+    <svg class="gear gear--small" viewBox="0 0 200 200"><use href="#gearShape"/></svg>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <div class="hero__content">
+    <div class="hero__left reveal-left">
+      <p class="eyebrow" data-key="hero.eyebrow">// it_administrator.init()</p>
+      <h1 class="hero__name">
+        <span class="hero__name-first">Jakub</span>
+        <span class="hero__name-last">Krukowski</span>
+      </h1>
+      <p class="hero__role" data-key="hero.role">IT Administrator</p>
+
+      <div class="hero__cta">
+        <a href="assets/resume.pdf" target="_blank" class="btn btn--primary" data-key="hero.resume">Resume</a>
+        <a href="#skills" class="btn btn--outline" data-key="hero.skills">Skills</a>
+      </div>
+
+      <div class="hero__social">
+        <a href="https://www.linkedin.com/in/krukuczek/" target="_blank" rel="noopener" aria-label="LinkedIn" class="social"><i class="bi bi-linkedin"></i></a>
+        <a href="https://github.com/krukuczek" target="_blank" rel="noopener" aria-label="GitHub" class="social"><i class="bi bi-github"></i></a>
+        <a href="mailto:krukuczek@gmail.com" aria-label="Email" class="social"><i class="bi bi-envelope-fill"></i></a>
+      </div>
+    </div>
+
+    <div class="hero__right reveal-right">
+      <div class="portrait">
+        <div class="portrait__frame">
+          <img src="assets/profile_photo.png" alt="Jakub Krukowski" class="portrait__placeholder"> ## zdjęcie profilowe
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll down"><i class="bi bi-chevron-down"></i></a>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="about">
+  <div class="about__inner">
+    <div class="about__left reveal-left">
+      <h2 class="section-title"><span data-key="about.title">About</span><span class="section-title__bar"></span></h2>
+      <div class="about__text" data-key-html="about.p1">
+        <p>Professionally, I deal with IT administration in a broad sense — from end users, through applications, to systems and infrastructure. I enjoy solving problems and finding better ways to do things. Automation, optimization, "maybe there's a better way?" — that's my natural way of thinking. My go-to questions for every task are: why? what for? what's the outcome? what can be improved?</p>
+        <p>I've had the chance to work in a large-scale environment — managing infrastructure, MDM systems, user and team support, handling both application and infrastructure issues. It taught me to look at IT holistically, not just through the lens of a single ticket or system. Outside of my day-to-day work I'm developing my skills in pentesting and keeping up with tech trends — because standing still in IT simply isn't an option.</p>
+        <p>Outside the screen — I play violin, fly drones, play board games, do sports, travel. I like trying new things and understanding how the world works — whether it's a new technology, a book, or a completely new hobby.</p>
+      </div>
+    </div>
+    <div class="about__right reveal-right">
+      <img src="assets/kali_logo.png" alt="Kali Linux Logo" class="dragon-big" viewBox="0 0 240 300" aria-hidden="true">
+    </div>
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section id="skills" class="skills">
+  <div class="skills__bg" aria-hidden="true">
+    <div class="scanlines"></div>
+  </div>
+  <div class="skills__inner">
+    <h2 class="section-title section-title--center"><span data-key="skills.title">Skills</span><span class="section-title__bar section-title__bar--center"></span></h2>
+
+    <div class="skills__grid">
+
+      <div class="skill-col reveal-left">
+        <h3 class="skill-col__title skill-col__title--admin" data-key="skills.administrative">Administrative</h3>
+        <ul class="skill-list">
+          <li><i class="bi"><img src="assets/icons/ad.png" alt="Active Directory Logo" class="icons"></i><span>Active Directory</span></li>
+          <li><i class="bi"><img src="assets/icons/azure-a.png" alt="Azure Logo" class="icons"></i><span>Azure</span></li>
+          <li><i class="bi"><img src="assets/icons/exchange.png" alt="Exchange Logo" class="icons"></i><span>Exchange</span></li>
+          <li><i class="bi"><img src="assets/icons/sharepoint.png" alt="SharePoint Logo" class="icons"></i><span>SharePoint</span></li>
+          <li><i class="bi bi-database-fill"></i><span>Microsoft SQL</span></li>
+          <li><i class="bi"><img src="assets/icons/ws.png" alt="Windows Server Logo" class="icons"></i><span>Windows Server</span></li>
+          <li><i class="bi"><img src="assets/icons/linux.png" alt="Linux Logo" class="icons"></i><span>Linux</span></li>
+          <li><i class="bi bi-terminal-fill"></i><span>PowerShell / Bash</span></li>
+          <li><i class="bi bi-hdd-network-fill"></i><span data-key="skills.networking">Networking</span></li>
+          <li><i class="bi"><img src="assets/icons/pki.png" alt="PKI Logo" class="icons"></i><span>PKI</span></li>
+        </ul>
+      </div>
+
+      <div class="skill-col reveal-left">
+        <h3 class="skill-col__title skill-col__title--defensive" data-key="skills.defensive">Defensive</h3>
+        <ul class="skill-list">
+          <li><i class="bi bi-shield-lock-fill"></i><span>DLP (Safetica)</span></li>
+          <li><i class="bi bi-shield-fill-check"></i><span>XDR/AV (ESET)</span></li>
+          <li><i class="bi"><img src="assets/icons/siem.png" alt="SIEM Logo" class="icons"></i><span>SIEM</span></li>
+        </ul>
+        <h3 class="skill-col__title skill-col__title--offensive" data-key="skills.offensive">Offensive</h3>
+        <ul class="skill-list">
+          <li><i class="bi "><img src="assets/icons/nmap.png" alt="NMAP Logo" class="icons"></i><span>NMAP</span></li>
+          <li><i class="bi "><img src="assets/icons/metasploit.png" alt="Metasploit Logo" class="icons"></i><span>Metasploit</span></li>
+          <li><i class="bi "><img src="assets/icons/burp.png" alt="Burp Suite Logo" class="icons"></i><span>Burp Suite</span></li>
+          <li><i class="bi"><img src="assets/icons/owasp.png" alt="OWASP Logo" class="icons"></i><span>OWASP TOP 10*</span></li>
+          <li><i class="bi"><img src="assets/icons/blackhat.png" alt="John the Ripper Logo" class="icons"></i><span>John the Ripper</span></li>
+          <li><i class="bi"><img src="assets/icons/hydra.png" alt="Hydra Logo" class="icons"></i><span>Hydra</span></li>
+        </ul>
+      </div>
+
+      <div class="skill-col reveal-right">
+        <h3 class="skill-col__title skill-col__title--endpoint" data-key="skills.endpoint">Endpoint Management</h3>
+        <ul class="skill-list">
+          <li><i class="bi bi-phone-fill"></i><span>MDM (Proget)</span></li>
+          <li><i class="bi bi-apple"></i><span>iOS, MacOS, iPadOS, ABM</span></li>
+          <li><i class="bi bi-shield-shaded"></i><span>Samsung KNOX</span></li>
+          <li><i class="bi bi-diagram-2-fill"></i><span>UEM (Endpoint Central)</span></li>
+          <li><i class="bi bi-telephone-fill"></i><span>VoIP</span></li>
+        </ul>
+      </div>
+
+      <div class="skill-col reveal-right">
+        <h3 class="skill-col__title skill-col__title--creative" data-key="skills.creative">Creative</h3>
+        <ul class="skill-list">
+          <li><i class="bi "><img src="assets/icons/photoshop.png" alt="Photoshop Logo" class="icons"></i><span>Photoshop</span></li>
+          <li><i class="bi "><img src="assets/icons/canva.png" alt="Canva Logo" class="icons"></i><span>Canva</span></li>
+          <li><i class="bi "><img src="assets/icons/figma.png" alt="Figma Logo" class="icons"></i><span>Figma</span></li>
+          <li><i class="bi "><img src="assets/icons/davinci.png" alt="DaVinci Logo" class="icons"></i><span>DaVinci</span></li>
+        </ul>
+        <h3 class="skill-col__title skill-col__title--tools" data-key="skills.tools">Tools</h3>
+        <ul class="skill-list">
+          <li><i class="bi "><img src="assets/icons/excel.png" alt="Excel Logo" class="icons"></i><span data-key="skills.excel">Excel (advanced)</span></li>
+          <li><i class="bi bi-headset"></i><span data-key="skills.servicedesk">Service Desk</span></li>
+          <li><i class="bi bi-code-slash"></i><span>HTML/CSS/JS</span></li>
+          <li><i class="bi bi-github"></i><span>GitHub</span></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>&copy; 2026 Jakub Krukowski</p>
+</footer>
+
+<!-- ===== SVG SHAPES ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="gearShape">
+      <path fill="currentColor" d="M100 60 L112 30 L128 33 L136 64 L156 75 L184 60 L196 72 L181 100 L188 122 L218 130 L218 148 L188 156 L181 178 L196 196 L184 208 L156 193 L136 204 L128 235 L112 238 L100 208 L78 197 L52 210 L40 198 L53 172 L46 150 L16 142 L16 124 L46 116 L53 92 L40 66 L52 54 L78 67 Z M118 100a32 32 0 1 0 0.1 0Z" fill-rule="evenodd"/>
+    </g>
+    <g id="dragonShape">
+      <path fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"
+        d="M120 30 C160 10 210 20 230 10 M230 10 C220 25 200 30 185 28
+           M120 30 C90 35 70 55 70 85 C70 120 100 140 110 175 C120 215 95 250 60 270 C45 278 35 290 40 300
+           M70 85 C50 80 30 90 25 100
+           M85 60 C70 55 55 60 50 70" />
+      <circle cx="128" cy="38" r="3" fill="currentColor"/>
+    </g>
+  </defs>
+</svg>
+
+<script src="i18n.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
